@@ -1,0 +1,13 @@
+@'
+# Secrets
+*.env
+secrets.json
+*password*
+
+# Evidence files
+evidence/
+
+# OS noise
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .gitignore -Encoding UTF8
